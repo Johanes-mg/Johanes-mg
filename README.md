@@ -80,7 +80,7 @@ As a **2nd-year General Computer Science Bachelor's** student at the École Nati
 | [**Joinus**](https://github.com/Johanes-mg/Joinus)                   | Windows  | `Rust`                       |
 | [**JHotelDesktop**](https://github.com/Johanes-mg/JHotelDesktop)     | Windows  | `Rust` `SQLite`              |
 | [**OmniPrint**](https://github.com/Johanes-mg/OmniPrint)             | Windows  | `Rust` `SQLite`              |
-
+| [**LullaDesk**](https://github.com/Johanes-mg/LullaDesk)               | Windows  | `Rust`
 
 ### 📱 Mobile
 
