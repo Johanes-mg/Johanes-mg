@@ -91,6 +91,7 @@ As a **2nd-year General Computer Science Bachelor's** student at the École Nati
 | [**MangaChrono**](https://github.com/Johanes-mg/MangaChrono) | Android  | `Kotlin` |
 | [**Sumi**](https://github.com/Johanes-mg/Sumi)               | Android  | `Kotlin` |
 | [**Tsiamba**](https://github.com/Johanes-mg/Tsiamba)               | Android  | `Kotlin` |
+| [**LullabyApps**](https://github.com/Johanes-mg/LullabyApps)             | Android  | `Kotlin` |
 
 ---
 
